@@ -1,0 +1,23 @@
+# Tells the SARIT-corpus repository to rebuild the search site after every push here.
+# Needs a secret SARIT_DISPATCH_TOKEN (Settings → Secrets and variables → Actions):
+# a fine-grained GitHub token with access to wujastyk/SARIT-corpus,
+# permission "Contents: Read and write".
+name: Rebuild SARIT search site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send rebuild signal to wujastyk/SARIT-corpus
+        env:
+          GH_TOKEN: ${{ secrets.SARIT_DISPATCH_TOKEN }}
+        run: |
+          gh api repos/wujastyk/SARIT-corpus/dispatches \
+            -f event_type=gretil-updated \
+            -F "client_payload[commit]=${GITHUB_SHA}"
+          echo "Rebuild requested: https://github.com/wujastyk/SARIT-corpus/actions"
