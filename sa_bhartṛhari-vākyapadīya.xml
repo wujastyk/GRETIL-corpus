@@ -302,6 +302,7 @@
   <revisionDesc>
   <listChange>
   <change when-iso="2020-07-31" who="Maximilian Mehner">TEI encoding by mass conversion of GRETIL's Sanskrit corpus</change>
+  <change when-iso="2026-12-31">Vākyapadīya 3.9 (Kālasamuddeśa): restored verse 102 and the first pāda of verse 103, which had been conflated by eye-skip (vartamānasya / vartamānāpi), from the text of K. A. Subramania Iyer as given at https://www.wisdomlib.org/hinduism/book/vakyapadiya-of-bhartrihari. Corrected typing errors in 3.9.15, 20, 22, 26, 43, 83, 104 and 105. Prepared by Claude at the request of Dominik Wujastyk.</change>
   </listChange>
   </revisionDesc>
 
@@ -6224,7 +6225,7 @@
 </lg>
 
 <lg xml:id="BVaky_3,9.15">
-<l><seg type="pāda" n="a">pratibhaddhāś ca yās tena</seg> <seg type="pāda" n="b">citrā viśvasya vṛttayaḥ</seg> </l>
+<l><seg type="pāda" n="a">pratibaddhāś ca yās tena</seg> <seg type="pāda" n="b">citrā viśvasya vṛttayaḥ</seg> </l>
 <l><seg type="pāda" n="c">tāḥ sa evānujānāti</seg> <seg type="pāda" n="d">yathā tantuḥ śakuntikāḥ</seg> //</l>
 </lg>
 
@@ -6249,7 +6250,7 @@
 </lg>
 
 <lg xml:id="BVaky_3,9.20">
-<l><seg type="pāda" n="a">kāraṇānuvidhāyitvād</seg> <seg type="pāda" n="b">atha kāraṇa pūrvakāḥ</seg> </l>
+<l><seg type="pāda" n="a">kāraṇānuvidhāyitvād</seg> <seg type="pāda" n="b">atha kāraṇapūrvakāḥ</seg> </l>
 <l><seg type="pāda" n="c">guṇās tatropajāyante</seg> <seg type="pāda" n="d">svajātivyaktihetavaḥ</seg> //</l>
 </lg>
 
@@ -6260,7 +6261,7 @@
 
 <lg xml:id="BVaky_3,9.22">
 <l><seg type="pāda" n="a">anityasya yathotpāde</seg> <seg type="pāda" n="b">pāratantryaṃ tathā sthitau</seg> </l>
-<l><seg type="pāda" n="c">vināśāyaiva tat śṛṣṭam</seg> <seg type="pāda" n="d">asvādhīnasthitiṃ viduḥ</seg> //</l>
+<l><seg type="pāda" n="c">vināśāyaiva tat sṛṣṭam</seg> <seg type="pāda" n="d">asvādhīnasthitiṃ viduḥ</seg> //</l>
 </lg>
 
 <lg xml:id="BVaky_3,9.23">
@@ -6279,7 +6280,7 @@
 </lg>
 
 <lg xml:id="BVaky_3,9.26">
-<l><seg type="pāda" n="a">yathaivādbutayā vṛttyā</seg> <seg type="pāda" n="b">niṣkramaṃ nirnibandhanam</seg> </l>
+<l><seg type="pāda" n="a">yathaivādbhutayā vṛttyā</seg> <seg type="pāda" n="b">niṣkramaṃ nirnibandhanam</seg> </l>
 <l><seg type="pāda" n="c">apadaṃ jāyate sarvaṃ</seg> <seg type="pāda" n="d">tathāsyātmā prahīyate</seg> //</l>
 </lg>
 
@@ -6364,7 +6365,7 @@
 </lg>
 
 <lg xml:id="BVaky_3,9.43">
-<l><seg type="pāda" n="a">ayanapravibhāgaś ca</seg> <seg type="pāda" n="b">gatīś ca jyotiṣāṃ dhruvā</seg> </l>
+<l><seg type="pāda" n="a">ayanapravibhāgaś ca</seg> <seg type="pāda" n="b">gatiś ca jyotiṣāṃ dhruvā</seg> </l>
 <l><seg type="pāda" n="c">nivṛttiprabhavāś caiva</seg> <seg type="pāda" n="d">bhūtānāṃ tannibandhanāḥ</seg> //</l>
 </lg>
 
@@ -6565,7 +6566,7 @@
 
 <lg xml:id="BVaky_3,9.83*">
 <l><seg type="pāda" n="a">*na ca vicchinnarūpo 'pi</seg> <seg type="pāda" n="b">so 'virāmān nivartate</seg> </l>
-<l><seg type="pāda" n="c">sarvaiva hi kriyānyena</seg> <seg type="pāda" n="d">samkīrṇevopalabhyate</seg> //</l>
+<l><seg type="pāda" n="c">sarvaiva hi kriyānyena</seg> <seg type="pāda" n="d">saṃkīrṇevopalabhyate</seg> //</l>
 </lg>
 
 <lg xml:id="BVaky_3,9.84">
@@ -6658,19 +6659,24 @@
 <l><seg type="pāda" n="c">atyajantau prapadyete</seg> <seg type="pāda" n="d">viruddhāśrayarūpatām</seg> //</l>
 </lg>
 
+<lg xml:id="BVaky_3,9.102">
+<l><seg type="pāda" n="a">adhvano vartamānasya</seg> <seg type="pāda" n="b">yaḥ śeṣo ya upakramaḥ</seg> </l>
+<l><seg type="pāda" n="c">tad vartamānasāmīpyaṃ</seg> <seg type="pāda" n="d">śāstre bhedena darśitam</seg> //</l>
+</lg>
+
 <lg xml:id="BVaky_3,9.103">
-<l><seg type="pāda" n="a">adhvano vartamānasya</seg> <seg type="pāda" n="b">viṣayeṇa bhaviṣyatā</seg> </l>
+<l><seg type="pāda" n="a">āśaṃsā vartamānāpi</seg> <seg type="pāda" n="b">viṣayeṇa bhaviṣyatā</seg> </l>
 <l><seg type="pāda" n="c">bhāṣye bhaviṣyatkāleti</seg> <seg type="pāda" n="d">kāryārthaṃ vyapadiśyate</seg> //</l>
 </lg>
 
 <lg xml:id="BVaky_3,9.104">
-<l><seg type="pāda" n="a">icchā cikīrśatīty atra</seg> <seg type="pāda" n="b">svakālam anurudhyate</seg> </l>
+<l><seg type="pāda" n="a">icchā cikīrṣatīty atra</seg> <seg type="pāda" n="b">svakālam anurudhyate</seg> </l>
 <l><seg type="pāda" n="c">bhaviṣyati prakṛtyarthe</seg> <seg type="pāda" n="d">tatkālaṃ nānurudhyate</seg> //</l>
 </lg>
 
 <lg xml:id="BVaky_3,9.105">
 <l><seg type="pāda" n="a">āśāsyamānatantratvād</seg> <seg type="pāda" n="b">āśaṃsāyāṃ viparyayaḥ</seg> </l>
-<l><seg type="pāda" n="c">prayoktṛdharmaḥ śabdārthe</seg> <seg type="pāda" n="d">śabdair evānuśajyate</seg> //</l>
+<l><seg type="pāda" n="c">prayoktṛdharmaḥ śabdārthe</seg> <seg type="pāda" n="d">śabdair evānuṣajyate</seg> //</l>
 </lg>
 
 <lg xml:id="BVaky_3,9.106">
